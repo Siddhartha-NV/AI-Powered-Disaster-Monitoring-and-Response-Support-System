@@ -1,0 +1,21 @@
+text,disaster_type,urgency
+"Breaking: Massive 7.2 magnitude earthquake hits central Mexico. Buildings shaking.",Earthquake,High
+"Flash floods reported in downtown Houston after heavy rainfall. Many streets are underwater.",Flood,High
+"Firefighters are battling a large wildfire spreading near the Hollywood Hills. Evacuations ordered.",Wildfire,High
+"Help! We are trapped on our roof at 123 Oak Street due to rising floodwaters. Need rescue ASAP!",Rescue,High
+"The local charity is organizing a food drive for the victims of the recent floods. Donations needed.",Flood,Low
+"Remembering the great earthquake of 1999. A day we will never forget.",Earthquake,Low
+"Weather forecast predicts a sunny weekend, perfect for a picnic.",Not_Disaster,None
+"I can't believe the traffic on the I-5 today, it's a disaster!",Not_Disaster,None
+"My building is shaking violently, I think it's an earthquake! I'm in Los Angeles.",Earthquake,High
+"Water is entering our home in the Spring Branch area. Please send help!",Rescue,High
+"A small brush fire was quickly contained by the local fire department. No threat to homes.",Wildfire,Low
+"New earthquake-proof building standards announced by the city council.",Not_Disaster,None
+"My town is on fire, we need help in the Santa Cruz mountains!",Wildfire,High
+"Just felt a tremor here in San Diego, was that an earthquake?",Earthquake,Low
+"Reports of a 5-alarm fire at the chemical plant on the east side.",Wildfire,High
+"The river has breached its banks, our street is a lake. We're at 455 Main St.",Rescue,High
+"Volunteers needed to pack sandbags ahead of the expected flooding.",Flood,Low
+"The aftershock was smaller but still scary.",Earthquake,Low
+"I love watching storm clouds gather, so beautiful.",Not_Disaster,None
+"Is anyone else stuck in this traffic? It's a complete standstill, a real disaster of a commute.",Not_Disaster,None
